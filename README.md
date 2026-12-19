@@ -81,7 +81,7 @@ Abrir el notebook correspondiente y ejecutar las celdas en orden.
 |---|---|---|---|---|---|---|---|
 | Logistic Regression | — | — | — | — | — | — | — |
 | Decision Tree | — | — | — | — | — | — | — |
-| Random Forest | — | — | — | — | — | — | — |
+| Random Forest | 0.8048 | 0.0086 | 0.8858 | 0.8117 | 0.7974 | 0.8045 | 0.8928 |
 | SVM | — | — | — | — | — | — | — |
 | Gaussian Naive Bayes | — | — | — | — | — | — | — |
 

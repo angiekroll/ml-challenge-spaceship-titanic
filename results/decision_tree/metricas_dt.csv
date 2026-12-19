@@ -1,0 +1,2 @@
+modelo,accuracy_mean,accuracy_std,train_accuracy,precision,recall,f1,roc_auc,mejores_params
+Árbol de Decisión,0.7866094358687948,0.006410509789532713,0.829546645957506,0.7970023122348243,0.7747864318330073,0.7851125744790204,0.8765954254753854,"{""criterion"": ""gini"", ""max_depth"": 8, ""min_samples_leaf"": 20}"

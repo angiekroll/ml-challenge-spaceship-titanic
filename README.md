@@ -80,7 +80,7 @@ Abrir el notebook correspondiente y ejecutar las celdas en orden.
 | Modelo | Accuracy | Std | Train Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|---|---|
 | Logistic Regression | — | — | — | — | — | — | — |
-| Decision Tree | — | — | — | — | — | — | — |
+| Decision Tree | 0.7866 | 0.0064 | 0.8295 | 0.7970 | 0.7748 | 0.7851 | 0.8766 |
 | Random Forest | — | — | — | — | — | — | — |
 | SVM | — | — | — | — | — | — | — |
 | Gaussian Naive Bayes | — | — | — | — | — | — | — |

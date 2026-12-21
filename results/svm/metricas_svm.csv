@@ -1,0 +1,2 @@
+modelo,accuracy_mean,accuracy_std,train_accuracy,precision,recall,f1,roc_auc,mejores_params
+SVM,0.799033080530522,0.011550777260586034,0.8229604216431404,0.789733604812256,0.8190943248532291,0.8040693435430935,0.8765260849945464,"[{""C"": 1, ""gamma"": ""scale""}, {""C"": 10, ""gamma"": 0.01}, {""C"": 1, ""gamma"": 0.1}, {""C"": 1, ""gamma"": ""scale""}, {""C"": 10, ""gamma"": ""scale""}]"

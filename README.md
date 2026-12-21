@@ -79,7 +79,7 @@ Abrir el notebook correspondiente y ejecutar las celdas en orden.
 
 | Modelo | Accuracy | Std | Train Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|---|---|
-| Logistic Regression | — | — | — | — | — | — | — |
+| Logistic Regression | 0.7920 | 0.0064 | 0.7929 | 0.7798 | 0.8180 | 0.7984 | 0.8799 |
 | Decision Tree | 0.7866 | 0.0064 | 0.8295 | 0.7970 | 0.7748 | 0.7851 | 0.8766 |
 | Random Forest | 0.8048 | 0.0096 | 0.8858 | 0.8117 | 0.7974 | 0.8045 | 0.8928 |
 | SVM | 0.7990 | 0.0116 | 0.8230 | 0.7897 | 0.8191 | 0.8041 | 0.8765 |

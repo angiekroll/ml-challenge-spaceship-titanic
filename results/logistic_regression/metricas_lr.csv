@@ -1,0 +1,2 @@
+modelo,accuracy_mean,accuracy_std,train_accuracy,precision,recall,f1,roc_auc,mejores_params
+Regresión Logística,0.7920166941174213,0.0063546068841217095,0.7928505592982704,0.7798408924553785,0.8179569471624266,0.7984018583821522,0.8799043121621735,"{""C"": 10, ""preparacion"": ""sin_log_sin_total""}"

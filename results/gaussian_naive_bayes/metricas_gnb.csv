@@ -1,0 +1,2 @@
+modelo,accuracy_mean,accuracy_std,train_accuracy,precision,recall,f1,roc_auc,mejores_params
+Naive Bayes Gaussiano,0.7807426725013581,0.0058362826439938625,0.7815483695154375,0.7645937847894385,0.8158969341161122,0.7893155869495394,0.8549336681836976,"{""var_smoothing"": 0.1, ""log_gastos"": false, ""con_total"": false}"

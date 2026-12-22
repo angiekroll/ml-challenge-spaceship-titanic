@@ -30,7 +30,7 @@ La distribución de los modelos quedó de la siguiente manera:
 
 Cada integrante se encarga del preprocesamiento específico, entrenamiento, ajuste de hiperparámetros y evaluación de su modelo.
 
-El EDA general, la integración de los resultados, la comparación de los modelos y las conclusiones se trabajaron en conjunto. Para la elaboración del informe técnico utilizamos Overleaf.
+Diego desarrolló además el EDA, Ángela organizó el repositorio, Juan preparó el código base común y Rafael, el notebook de comparación. La integración de los resultados, las conclusiones y el informe se trabajaron en conjunto. Para la elaboración del informe técnico utilizamos Overleaf.
 
 ## Metodología
 
@@ -57,6 +57,19 @@ ml-challenge-spaceship-titanic/
 ├── README.md
 └── requirements.txt
 ```
+
+Notebooks:
+
+| Notebook | Contenido |
+|---|---|
+| `Codigo_Base.ipynb` | Código común: variables derivadas, reglas de imputación y folds |
+| `00_eda.ipynb` | Análisis exploratorio |
+| `01_logistic_regression.ipynb` | Regresión Logística |
+| `03_decision_tree.ipynb` | Árbol de Decisión |
+| `04_random_forest.ipynb` | Random Forest |
+| `05_svm.ipynb` | SVM |
+| `06_gaussian_naive_bayes.ipynb` | Naive Bayes Gaussiano |
+| `07_comparacion.ipynb` | Comparación de los cinco modelos y análisis de errores |
 
 ## Instalación y ejecución
 
@@ -92,7 +105,7 @@ Media de cada métrica en los 5 folds externos de la validación cruzada anidada
 - Random Forest obtiene la mayor accuracy media (0.8048 ± 0.0096) y el mayor ROC-AUC (0.8929). Supera a la SVM y a la Regresión Logística en los cinco folds, aunque por poco (0.58 y 1.28 puntos porcentuales de media) y sin una prueba de significación.
 - Random Forest es también el que más se sobreajusta (8.1 puntos entre entrenamiento y validación). La Regresión Logística y Naive Bayes Gaussiano casi no se sobreajustan, pero tienen un techo más bajo.
 - La transformación log(1+x) de los gastos empeoró la Regresión Logística y Naive Bayes, y el ajuste de C y gamma no mejoró la SVM respecto a sus valores por defecto.
-- Los errores de Random Forest se concentran en la cubierta G, en los menores de 13 años y en los pasajeros de origen Earth.
+- Los errores de Random Forest se concentran en la cubierta G, en los menores de 13 años, en los pasajeros de origen Earth y en los que viajan a PSO J318.5-22.
 - Si el criterio es la accuracy, métrica oficial del challenge, recomendamos Random Forest. Si se prioriza un modelo interpretable y sin sobreajuste, la Regresión Logística queda 1.3 puntos por debajo.
 
 ## Informe técnico

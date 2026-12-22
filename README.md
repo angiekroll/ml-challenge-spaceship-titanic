@@ -30,7 +30,7 @@ La distribución de los modelos quedó de la siguiente manera:
 
 Cada integrante se encarga del preprocesamiento específico, entrenamiento, ajuste de hiperparámetros y evaluación de su modelo.
 
-El EDA general, la integración de los resultados, la comparación de los modelos y las conclusiones se trabajarán en conjunto. Para la elaboración del informe técnico utilizamos Overleaf.
+El EDA general, la integración de los resultados, la comparación de los modelos y las conclusiones se trabajaron en conjunto. Para la elaboración del informe técnico utilizamos Overleaf.
 
 ## Metodología
 
@@ -73,22 +73,28 @@ Instalar las dependencias:
 pip install -r requirements.txt
 ```
 
-Abrir el notebook correspondiente y ejecutar las celdas en orden.
+Abrir el notebook correspondiente y ejecutar las celdas en orden. `notebooks/07_comparacion.ipynb` lee los `oof_*.csv` y `metricas_*.csv` de `results/`, por lo que se ejecuta después de los notebooks de los modelos.
 
 ## Resultados
+
+Media de cada métrica en los 5 folds externos de la validación cruzada anidada (desviación estándar muestral de la accuracy). La comparación conjunta, las curvas ROC y el análisis de errores están en `notebooks/07_comparacion.ipynb`.
 
 | Modelo | Accuracy | Std | Train Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|---|---|
 | Logistic Regression | 0.7920 | 0.0064 | 0.7929 | 0.7798 | 0.8180 | 0.7984 | 0.8799 |
 | Decision Tree | 0.7866 | 0.0064 | 0.8295 | 0.7970 | 0.7748 | 0.7851 | 0.8766 |
-| Random Forest | 0.8048 | 0.0096 | 0.8858 | 0.8117 | 0.7974 | 0.8045 | 0.8928 |
+| Random Forest | 0.8048 | 0.0096 | 0.8858 | 0.8117 | 0.7974 | 0.8044 | 0.8929 |
 | SVM | 0.7990 | 0.0116 | 0.8230 | 0.7897 | 0.8191 | 0.8041 | 0.8765 |
 | Gaussian Naive Bayes | 0.7807 | 0.0058 | 0.7815 | 0.7646 | 0.8159 | 0.7893 | 0.8549 |
 
 ## Conclusiones
 
-Pendientes de la comparación de los resultados de los cinco modelos.
+- Random Forest obtiene la mayor accuracy media (0.8048 ± 0.0096) y el mayor ROC-AUC (0.8929). Supera a la SVM y a la Regresión Logística en los cinco folds, aunque por poco (0.58 y 1.28 puntos porcentuales de media) y sin una prueba de significación.
+- Random Forest es también el que más se sobreajusta (8.1 puntos entre entrenamiento y validación). La Regresión Logística y Naive Bayes Gaussiano casi no se sobreajustan, pero tienen un techo más bajo.
+- La transformación log(1+x) de los gastos empeoró la Regresión Logística y Naive Bayes, y el ajuste de C y gamma no mejoró la SVM respecto a sus valores por defecto.
+- Los errores de Random Forest se concentran en la cubierta G, en los menores de 13 años y en los pasajeros de origen Earth.
+- Si el criterio es la accuracy, métrica oficial del challenge, recomendamos Random Forest. Si se prioriza un modelo interpretable y sin sobreajuste, la Regresión Logística queda 1.3 puntos por debajo.
 
 ## Informe técnico
 
-El informe técnico final estará disponible en el directorio [docs/](docs/).
+El informe técnico final está en [docs/informe_ml_challenge.pdf](docs/informe_ml_challenge.pdf).
